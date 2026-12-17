@@ -15,6 +15,8 @@ jobs:
           distribution: temurin
           java-version: '17'
       - uses: android-actions/setup-android@v3
+        with:
+          accept-sdk-licenses: true
       - run: |
           mkdir -p app/src/main/assets app/src/main/java/com/jogo
           cp "Ragdoll VR Sandbox.html" app/src/main/assets/index.html
