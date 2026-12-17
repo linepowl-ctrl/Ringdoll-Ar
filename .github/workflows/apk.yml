@@ -16,7 +16,8 @@ jobs:
           java-version: '17'
       - uses: android-actions/setup-android@v3
       - run: |
-          mkdir -p app/src/main/assets app/src/main/java/com/jogo
+          echo y | sdkmanager --licenses
+          mkdir -p app/src/main/ assets app/src/main/ java/com/jogo
           cp "Ragdoll VR Sandbox.html" app/src/main/assets/index.html
           printf 'rootProject.name="RingdollAr"\ninclude(":app")\n' > settings.gradle
           printf 'plugins{id "com.android.application" version "8.2.2" apply false}\n' > build.gradle
